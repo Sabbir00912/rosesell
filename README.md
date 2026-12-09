@@ -1,8 +1,8 @@
+# RoseSell
+
 <p align="center">
   <img src="https://rosesell-demo.netlify.app/brand/logo-full-dark.png" alt="RoseSell" width="360">
 </p>
-
-<h1 align="center">RoseSell</h1>
 
 <p align="center">
   AI-assisted sales and customer-support software for F-commerce and e-commerce businesses.
